@@ -1,6 +1,7 @@
-This is a listing of my software engineering projects
+This page contains a listing of my software engineering projects
 
 #### Tools and Competencies
+
 1. ReactJS, JavaScript and Typescript :technologist:
    * [Conure](https://www.conureapp.co.uk/) - A gamified task & planning web app.
    * [Namespace](https://nmspace.org) (Frontend) - Online Coding Education Platform & HackTheMidlands5.0 Project!
@@ -22,4 +23,6 @@ This is a listing of my software engineering projects
 1. C# & ASP.NET
    * [CurioBlog](https://curioblog.co.uk) (Backend & CMS) - My Blog!
   
-Other stuff I know/use: Docker :whale:, MySQL :card_file_box:, HTML, PHP, Git, Figma.
+#### Typesetting Projects
+
+* [common-sense-ltx](https://github.com/mgsium/common-sense-ltx) - Thomas Paine's 1776 pamphlet _Common Sense_, typeset with LaTeX.
