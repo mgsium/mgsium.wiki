@@ -26,3 +26,4 @@ This page contains a listing of my software engineering projects
 #### Typesetting Projects
 
 * [common-sense-ltx](https://github.com/mgsium/common-sense-ltx) - Thomas Paine's 1776 pamphlet _Common Sense_, typeset with LaTeX.
+* [aesop-fables-ltx](https://github.com/mgsium/aesop-fables-xltx) - Aesop's Fables, typeset with XeLaTeX
