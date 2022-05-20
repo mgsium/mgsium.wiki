@@ -3,7 +3,7 @@ This page contains a listing of my software engineering projects
 #### Tools and Competencies
 
 1. ReactJS, JavaScript and Typescript :technologist:
-   * [Conure](https://www.conureapp.co.uk/) - A gamified task & planning web app.
+   * [Conure](https://github.com/mgsium/Conure) - A gamified task & planning web app.
    * [Namespace](https://nmspace.org) (Frontend) - Online Coding Education Platform & HackTheMidlands5.0 Project!
    * [Sol](https://learnwithsol.com) - Video-based Learning Platform & ThetaHacks Best Duo Hack Winner!
    * [GameOfLifeNeo](https://gameoflifeneo.co.uk/) - Multicolor Web-Based Implementation of Conway's Game of Life.
